@@ -1,3 +1,5 @@
+Finalise release changes in the main branch. Create all release commits. Push changes to remote.
+
 Type `git tag` to see previous versions; you'll find something like:
 
 ```
