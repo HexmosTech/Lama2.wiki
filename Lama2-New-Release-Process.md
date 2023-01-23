@@ -8,6 +8,7 @@
 - [ ] Verify: Do I need to update the Iro syntax? If yes, then I need to update VSCode extension as well
 - [ ] Prepare release notes
 - [ ] Update readme?
+- [ ] Verify functionality in different OSes
 
 ## Release steps
 
