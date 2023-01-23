@@ -9,7 +9,7 @@
 - [ ] Prepare release notes
 - [ ] Update readme?
 - [ ] Verify functionality in different OSes
-- [ ] Re-read all relevant comments & update if necessary
+- [ ] Re-read all relevant comments in code & update if necessary
 
 ## Release steps
 
