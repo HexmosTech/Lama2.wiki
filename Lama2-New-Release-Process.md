@@ -1,3 +1,16 @@
+## Pre-release checklist
+
+- [ ] Run `make lint` and clear all issues
+- [ ] Document important methods
+- [ ] Add documentation pages in MkDocs
+- [ ] Add test cases and/or fix broken ones
+- [ ] Redraw/Fix diagrams which may be irrelevant
+- [ ] Verify: Do I need to update the Iro syntax? If yes, then I need to update VSCode extension as well
+- [ ] Prepare release notes
+- [ ] Update readme?
+
+## Release steps
+
 Finalise release changes in the main branch. Create all release commits. Push changes to remote.
 
 Type `git tag` to see previous versions; you'll find something like:
